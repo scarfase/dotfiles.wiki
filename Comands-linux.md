@@ -100,3 +100,6 @@ tar xvjf archive.tar.bz2 -C /path_to_unzip</pre>
 
 ##Copy use ssh
 <pre>scp user@remote.host:file.txt /some/local/directory</pre>
+
+##Watching the end of a document
+tail -f /path/to/file
