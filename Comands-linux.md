@@ -95,7 +95,7 @@ tar xvjf archive.tar.bz2 -C /path_to_unzip</pre>
 ##Format to XFS FS
 <pre>mkfs -t xfs -i size=512 /dev/sd*</pre>
 
-##Realse OS
+##Realese OS
 <pre>cat /etc/*release </pre>
 
 ##Copy use ssh
