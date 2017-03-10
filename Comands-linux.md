@@ -106,3 +106,6 @@ tail -f /path/to/file
 
 ##Delete comments
 egrep -v '^(#|$)' /path/to/file | less
+
+##View connection on port
+iftop -i venet0:0 -f "dst port 22"
