@@ -102,10 +102,10 @@ tar xvjf archive.tar.bz2 -C /path_to_unzip</pre>
 <pre>scp user@remote.host:file.txt /some/local/directory</pre>
 
 ##Watching the end of a document
-tail -f /path/to/file
+<pre>tail -f /path/to/file</pre>
 
 ##Delete comments
-egrep -v '^(#|$)' /path/to/file | less
+<pre>egrep -v '^(#|$)' /path/to/file | less</pre>
 
 ##View connection on port
-iftop -i venet0:0 -f "dst port 22"
+<pre>iftop -i venet0:0 -f "dst port 22"</pre>
