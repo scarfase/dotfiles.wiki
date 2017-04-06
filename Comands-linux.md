@@ -109,3 +109,6 @@ tar xvjf archive.tar.bz2 -C /path_to_unzip</pre>
 
 ##View connection on port
 <pre>iftop -i venet0:0 -f "dst port 22"</pre>
+
+##Show hardware
+<pre>lshw</pre>
